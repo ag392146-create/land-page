@@ -119,5 +119,39 @@ ul{
 }
 
 
+.quote{
+    background-color:lightgray;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+}
+
+.quote p,
+.quote cite {
+    width: 55%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.quote p{
+    font-size: 36px;
+    font-weight:300;
+    font-style: italic;
+    text-align: center;
+}
+
+
+.quote cite{
+    font-weight: 900;
+    font-size: x-large;
+    text-align: right;
+}
+
+
+
+
+
+
 
 
