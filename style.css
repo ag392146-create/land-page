@@ -1,7 +1,7 @@
 
 
 body{
-    font-family:"Robote",sans-serif;
+    font-family:"Roboto",sans-serif;
     margin: 0;
     display: flex;
     flex-direction: column;
@@ -18,7 +18,7 @@ body{
 }
 
 .hero h1{
-    font-size: 48px;
+    font-size: 38px;
     color: #F9FAF8;
     font-weight: 900;
 }
@@ -40,9 +40,10 @@ body{
 
 .hero img{
     width: 300px;
-    height: 250px;
+    height: 230px;
     border-radius: 5px;
     margin-top: 20px;
+    margin-bottom: 30px;
 }
 
 .hero{
@@ -53,12 +54,14 @@ body{
 .header{
     display: flex;
     justify-content:space-around;
+    gap: 70px;
 }
 
 
  a{
     text-decoration: none;
     color:#E5E7EB;
+    font-size: 18px;
     font-weight: 100;
     
  }
@@ -77,9 +80,8 @@ ul{
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    margin-left: 200px;
+    margin-left: 160px;
     max-width: 600px;
-    margin-left: 210px;
     gap: 0;
 }
 
@@ -123,7 +125,7 @@ ul{
 
 
 .quote{
-    background-color:lightgray;
+    background-color:#E5E7EB;
     padding: 60px;
     display: flex;
     flex-direction: column;
