@@ -9,3 +9,4 @@ A coffee shop landing page built as part of The Odin Project curriculum.
 
 ## live preview
  https://ag392146-create.github.io/land-page/
+
