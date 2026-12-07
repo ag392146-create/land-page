@@ -148,9 +148,37 @@ ul{
     text-align: right;
 }
 
+.CTA{
+    max-width: 800px;
+    margin: 120px auto;
+    background-color:#3882F6;
+    padding: 5px 40px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
 
+.CTA-text h1{
+    color: white;
+}
 
+.CTA-text p{
+    color: white;
+    font-size: 18px;
+}
 
+.CTA button{
+
+    background-color:#3882F6 ;
+    color: white;
+    font-size: 15px;
+    border: 2px solid white;
+    border-radius: 10px;
+    white-space: nowrap;
+    padding: 10px 20px;
+}
 
 
 
